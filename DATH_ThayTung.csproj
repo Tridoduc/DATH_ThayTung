@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{553BD104-A368-4D51-B45E-DDB8AA570138}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>DATH_ThayTung</RootNamespace>
+    <AssemblyName>DATH_ThayTung</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CTruycapdulieu.cs" />
+    <Compile Include="DiaDiem\CDiaDiem.cs" />
+    <Compile Include="DiaDiem\FormDiaDiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DiaDiem\FormDiaDiem.Designer.cs">
+      <DependentUpon>FormDiaDiem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DiaDiem\XuLyDiaDiem.cs" />
+    <Compile Include="DonGia\CDonGia.cs" />
+    <Compile Include="DonGia\FormDongia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DonGia\FormDongia.Designer.cs">
+      <DependentUpon>FormDongia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DonGia\XuLyDonGia.cs" />
+    <Compile Include="KhachHang\CKhachHang.cs" />
+    <Compile Include="KhachHang\FormKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="KhachHang\FormKhachHang.Designer.cs">
+      <DependentUpon>FormKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="KhachHang\XuLyKhachHang.cs" />
+    <Compile Include="Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main.Designer.cs">
+      <DependentUpon>Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NhanVien\CNhanVien.cs" />
+    <Compile Include="NhanVien\FormNhanVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NhanVien\FormNhanVien.Designer.cs">
+      <DependentUpon>FormNhanVien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NhanVien\XuLyNhanVien.cs" />
+    <Compile Include="PhieuThue\CPhieuThue.cs" />
+    <Compile Include="PhieuThue\FormPhieuThue.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PhieuThue\FormPhieuThue.Designer.cs">
+      <DependentUpon>FormPhieuThue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PhieuThue\XuLyPhieuThue.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SanBong\CSanBong.cs" />
+    <Compile Include="SanBong\FormSanBong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SanBong\FormSanBong.Designer.cs">
+      <DependentUpon>FormSanBong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SanBong\XuLySanBong.cs" />
+    <EmbeddedResource Include="DiaDiem\FormDiaDiem.resx">
+      <DependentUpon>FormDiaDiem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DonGia\FormDongia.resx">
+      <DependentUpon>FormDongia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="KhachHang\FormKhachHang.resx">
+      <DependentUpon>FormKhachHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Main.resx">
+      <DependentUpon>Main.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NhanVien\FormNhanVien.resx">
+      <DependentUpon>FormNhanVien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PhieuThue\FormPhieuThue.resx">
+      <DependentUpon>FormPhieuThue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="SanBong\FormSanBong.resx">
+      <DependentUpon>FormSanBong.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
